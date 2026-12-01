@@ -47,3 +47,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | Quick sort | O(n log n) | O(n²) |
 
 ---
+## 💡 My favorite lab
+
+My favorite lab is 8 because hashing is very interesting and useful concept.
